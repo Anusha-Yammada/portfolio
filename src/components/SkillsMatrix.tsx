@@ -40,7 +40,7 @@ export const SkillsMatrix: React.FC = () => {
           Skills & <span className="gradient-text">Competencies</span>
         </h2>
         <p className="section-subtitle">
-          Comprehensive breakdown of skills spanning Generative AI, Python backend, multi-cloud platforms, and healthcare security standards.
+          Tools I have used at work and in my own projects.
         </p>
       </div>
 
@@ -130,25 +130,6 @@ export const SkillsMatrix: React.FC = () => {
                         {skill.tag}
                       </span>
                     )}
-                  </div>
-                  <div
-                    style={{
-                      height: '6px',
-                      width: '100%',
-                      background: 'rgba(255, 255, 255, 0.08)',
-                      borderRadius: '999px',
-                      overflow: 'hidden',
-                    }}
-                  >
-                    <div
-                      style={{
-                        height: '100%',
-                        width: `${skill.level}%`,
-                        background: 'linear-gradient(90deg, #6366f1 0%, #06b6d4 100%)',
-                        borderRadius: '999px',
-                        transition: 'width 1s ease-in-out',
-                      }}
-                    />
                   </div>
                 </div>
               ))}

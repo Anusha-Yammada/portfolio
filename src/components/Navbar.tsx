@@ -18,11 +18,8 @@ export const Navbar: React.FC = () => {
   const navLinks = [
     { name: 'About', href: '#about' },
     { name: 'Experience', href: '#experience' },
-    { name: 'Architecture', href: '#agent-architecture' },
     { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
-    { name: 'Repositories', href: '#fork-repos' },
-    { name: 'Q&A Console', href: '#ai-playground' },
     { name: 'Contact', href: '#contact' },
   ];
 

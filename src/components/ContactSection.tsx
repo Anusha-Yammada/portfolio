@@ -10,11 +10,11 @@ export const ContactSection: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formState.name || !formState.email || !formState.message) return;
+    // This is a static site with no server, so hand the message to the visitor's email app.
+    const subject = encodeURIComponent(`Portfolio message from ${formState.name}`);
+    const body = encodeURIComponent(`${formState.message}\n\n${formState.name}\n${formState.email}`);
+    window.location.href = `mailto:${PERSONAL_INFO.email}?subject=${subject}&body=${body}`;
     setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormState({ name: '', email: '', message: '' });
-    }, 4000);
   };
 
   return (
@@ -156,7 +156,7 @@ export const ContactSection: React.FC = () => {
                 Message Sent Successfully!
               </h4>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-                Thank you for reaching out. Anusha will respond to your email shortly.
+                Your email app should open with the message ready. Press send there, or email me directly.
               </p>
             </div>
           ) : (

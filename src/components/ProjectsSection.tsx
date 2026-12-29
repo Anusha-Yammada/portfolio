@@ -15,13 +15,13 @@ export const ProjectsSection: React.FC = () => {
       <div className="section-title-wrapper">
         <div className="section-badge">
           <Rocket size={14} />
-          <span>FEATURED IMPLEMENTATIONS</span>
+          <span>PROJECTS</span>
         </div>
         <h2 className="section-title">
-          Enterprise AI <span className="gradient-text">Projects</span>
+          Selected <span className="gradient-text">Projects</span>
         </h2>
         <p className="section-subtitle">
-          Selected production deployments showcasing agentic orchestration, RAG retrieval, FHIR healthcare integrations, and AI governance.
+          Client work, and two demos on GitHub that you can run yourself. The demos use synthetic data.
         </p>
       </div>
 
@@ -35,9 +35,8 @@ export const ProjectsSection: React.FC = () => {
       >
         {[
           { key: 'all', label: 'All Projects' },
-          { key: 'genai', label: 'Gen AI & RAG' },
-          { key: 'healthcare', label: 'Healthcare & HIPAA' },
-          { key: 'cloud', label: 'Cloud & Governance' },
+          { key: 'work', label: 'Client Work' },
+          { key: 'demo', label: 'GitHub Demos' },
         ].map((f) => (
           <button
             key={f.key}
@@ -210,7 +209,7 @@ export const ProjectsSection: React.FC = () => {
             </p>
 
             <h4 className="font-heading" style={{ fontSize: '1.1rem', color: '#fff', marginBottom: '0.75rem' }}>
-              System Architecture Highlights
+              What I built
             </h4>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.65rem', marginBottom: '1.5rem' }}>
               {selectedProject.architecture.map((item, idx) => (
@@ -221,9 +220,6 @@ export const ProjectsSection: React.FC = () => {
               ))}
             </ul>
 
-            <h4 className="font-heading" style={{ fontSize: '1.1rem', color: '#fff', marginBottom: '0.75rem' }}>
-              Key Performance Metrics
-            </h4>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', marginBottom: '1.5rem' }}>
               {selectedProject.metrics.map((metric, idx) => (
                 <span
@@ -243,7 +239,12 @@ export const ProjectsSection: React.FC = () => {
               ))}
             </div>
 
-            <div style={{ textAlign: 'right' }}>
+            <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.75rem' }}>
+              {selectedProject.url && (
+                <a href={selectedProject.url} target="_blank" rel="noopener noreferrer" className="outline-btn" style={{ fontSize: '0.85rem' }}>
+                  View on GitHub
+                </a>
+              )}
               <button onClick={() => setSelectedProject(null)} className="glow-btn" style={{ fontSize: '0.85rem' }}>
                 Close Preview
               </button>

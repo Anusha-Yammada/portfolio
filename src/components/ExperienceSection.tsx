@@ -18,7 +18,7 @@ export const ExperienceSection: React.FC = () => {
           Professional <span className="gradient-text">Experience</span>
         </h2>
         <p className="section-subtitle">
-          Engineering high-performance Python platforms, multi-agent AI solutions, and cloud architectures across enterprise and healthcare domains.
+          Python, AI and full stack work in healthcare and manufacturing.
         </p>
       </div>
 
@@ -177,7 +177,7 @@ export const ExperienceSection: React.FC = () => {
               textTransform: 'uppercase',
             }}
           >
-            Key Contributions & Technical Impact
+            What I did
           </h4>
 
           <ul

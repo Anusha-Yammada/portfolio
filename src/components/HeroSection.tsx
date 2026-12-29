@@ -8,10 +8,10 @@ export const HeroSection: React.FC = () => {
   const [roleTextIndex, setRoleTextIndex] = useState(0);
 
   const roles = [
-    "Senior Gen AI & Python Engineer",
-    "Agentic AI Architect (LangGraph & CrewAI)",
-    "Enterprise RAG & Vector Search Engineer",
-    "Cloud & MLOps Specialist (GCP / AWS / Azure)"
+    "Senior Full Stack AI Engineer",
+    "Python, FastAPI and TypeScript",
+    "RAG and Agent Workflows",
+    "Azure, AWS and GCP"
   ];
 
   useEffect(() => {
@@ -220,9 +220,9 @@ export const HeroSection: React.FC = () => {
               <ChevronRight size={18} />
             </a>
 
-            <a href="#fork-repos" className="outline-btn">
+            <a href="#projects" className="outline-btn">
               <GithubIcon size={18} />
-              <span>Fork Public Repos</span>
+              <span>View Projects</span>
             </a>
 
             <a
@@ -351,7 +351,7 @@ export const HeroSection: React.FC = () => {
                 $ cat expertise.json
               </div>
               <div className="font-mono" style={{ fontSize: '0.75rem', color: '#94a3b8' }}>
-                {`{ "developer": "Anusha Yammada", "stack": ["Python", "FastAPI", "LangGraph", "GCP"] }`}
+                {`{ "developer": "Anusha Yammada", "stack": ["Python", "FastAPI", "TypeScript", "Azure"] }`}
               </div>
             </div>
           </div>

@@ -1,30 +1,28 @@
-# Anusha Yammada — Senior Gen AI & Python Engineer Portfolio
+# Anusha Yammada portfolio
 
 [![Live Portfolio Website](https://img.shields.io/badge/Live%20Website-anusha--yammada.github.io%2Fportfolio-6366f1?style=for-the-badge&logo=react)](https://anusha-yammada.github.io/portfolio/)
 
 > **Live Portfolio Web Application**: [https://anusha-yammada.github.io/portfolio/](https://anusha-yammada.github.io/portfolio/)
 
-Personal engineering portfolio showcasing multi-agent AI architectures, enterprise RAG search engines, FastAPI microservices, and production Python code implementations.
+Personal site with work history, client projects and two runnable demos.
 
 ---
 
 ## Tech Stack
 
-- **Frontend Framework**: React 18, TypeScript, Vite
+- **Frontend Framework**: React 19, TypeScript, Vite
 - **Styling**: Vanilla CSS Cyber Design System, Glassmorphism, Responsive Grid
 - **Icons**: Lucide React
 - **Hosting**: GitHub Pages (`gh-pages`)
 
 ---
 
-## Key Portfolio Sections
+## Sections
 
-- **Hero & Role Switcher**: Dynamic intro with interactive neural particle canvas.
-- **Career Experience**: Detailed timeline for LeapGen AI, Carbon 3D US, and Carbon 3D India.
-- **AI Architecture Showcase**: Interactive state machine diagrams for LangGraph, Vertex AI Vector Search, and Model Context Protocol (MCP).
-- **Production Code Snippets**: Copyable Python implementation code.
-- **Open Source Repository Hub**: 1-click fork links for top AI projects.
-- **Interactive Q&A Console**: Real-time developer knowledge search assistant.
+- **Experience**: work history and education
+- **Skills**: grouped by area
+- **Projects**: client work, plus demos with GitHub links
+- **Contact**: opens the visitor's email app; the site has no server
 
 ---
 
